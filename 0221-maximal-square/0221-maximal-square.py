@@ -4,23 +4,24 @@ class Solution(object):
         if not matrix:
             return 0
 
+        rows = len(matrix)
         cols = len(matrix[0])
-        dp = [0] * (cols + 1)
+        dp = [[0] * cols for _ in range(rows)]
         largest = 0
 
-        for row in matrix:
-            diagonal = 1
+        for i in range(rows):
+            for j in range(cols):
+                if matrix[i][j] == '1':
+                    if i == 0 or j == 0:
+                        dp[i][j] = 1
+                    else:
+                        dp[i][j] = 1 + min(
+                            dp[i-1][j],
+                            dp[i][j-1],
+                            dp[i-1][j-1]
+                        )
 
-            for j in range(1, cols + 1):
-                top = dp[j]
-
-                if row[j - 1] == '1':
-                    dp[j] = min(dp[j], dp[j - 1], diagonal) + 1
-                    largest = max(largest, dp[j])
-                else:
-                    dp[j] = 0
-
-                diagonal = top
+                    largest = max(largest, dp[i][j])
 
         return largest * largest
 atexit.register(lambda:(open("display_runtime.txt","w").write("000")))        
