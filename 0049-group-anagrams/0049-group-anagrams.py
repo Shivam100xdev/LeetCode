@@ -4,17 +4,13 @@ class Solution(object):
         groups = {}
 
         for word in strs:
-            count = [0] * 26
-
-            for ch in word:
-                count[ord(ch) - ord('a')] += 1
-
-            key = tuple(count)
+            key = ''.join(sorted(word))
 
             if key not in groups:
                 groups[key] = []
 
             groups[key].append(word)
-        return groups.values()
+
+        return list(groups.values())
 
 atexit.register(lambda:(open("display_runtime.txt","w").write("000")))
