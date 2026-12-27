@@ -204,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/Shivam100xdev/LeetCode/tree/master/0709-to-lower-case) |
 | [0819-most-common-word](https://github.com/Shivam100xdev/LeetCode/tree/master/0819-most-common-word) |
 | [0966-vowel-spellchecker](https://github.com/Shivam100xdev/LeetCode/tree/master/0966-vowel-spellchecker) |
+| [1044-longest-duplicate-substring](https://github.com/Shivam100xdev/LeetCode/tree/master/1044-longest-duplicate-substring) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Shivam100xdev/LeetCode/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Shivam100xdev/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Greedy
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/Shivam100xdev/LeetCode/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/Shivam100xdev/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/Shivam100xdev/LeetCode/tree/master/0713-subarray-product-less-than-k) |
+| [1044-longest-duplicate-substring](https://github.com/Shivam100xdev/LeetCode/tree/master/1044-longest-duplicate-substring) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Shivam100xdev/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/Shivam100xdev/LeetCode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/Shivam100xdev/LeetCode/tree/master/0713-subarray-product-less-than-k) |
+| [1044-longest-duplicate-substring](https://github.com/Shivam100xdev/LeetCode/tree/master/1044-longest-duplicate-substring) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -350,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shivam100xdev/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/Shivam100xdev/LeetCode/tree/master/0459-repeated-substring-pattern) |
 | [0686-repeated-string-match](https://github.com/Shivam100xdev/LeetCode/tree/master/0686-repeated-string-match) |
+| [1044-longest-duplicate-substring](https://github.com/Shivam100xdev/LeetCode/tree/master/1044-longest-duplicate-substring) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
@@ -361,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shivam100xdev/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0686-repeated-string-match](https://github.com/Shivam100xdev/LeetCode/tree/master/0686-repeated-string-match) |
+| [1044-longest-duplicate-substring](https://github.com/Shivam100xdev/LeetCode/tree/master/1044-longest-duplicate-substring) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -504,4 +509,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/Shivam100xdev/LeetCode/tree/master/0218-the-skyline-problem) |
+## Rolling Hash
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/Shivam100xdev/LeetCode/tree/master/1044-longest-duplicate-substring) |
+## Suffix Array
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/Shivam100xdev/LeetCode/tree/master/1044-longest-duplicate-substring) |
+## Hash Function
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/Shivam100xdev/LeetCode/tree/master/1044-longest-duplicate-substring) |
+## Suffix Automaton
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/Shivam100xdev/LeetCode/tree/master/1044-longest-duplicate-substring) |
+## Suffix Tree
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/Shivam100xdev/LeetCode/tree/master/1044-longest-duplicate-substring) |
 <!---LeetCode Topics End-->
